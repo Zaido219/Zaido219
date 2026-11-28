@@ -5,11 +5,11 @@
 <br /><br />
 <div align="center">
 
-  <h3>
-  Software Developer | Backend Engineering, C#/.NET & AI Systems
+<h3>
+  Software Developer | C#/.NET, Python & AI Engineering
 </h3>
 <p>
-  Building reliable software through thoughtful engineering and continuous exploration.
+  Understanding systems. Building from first principles. Engineering with purpose.
 </p>
 </div>
 
@@ -17,11 +17,16 @@
 
 ### 💻 About Me
 
-* 🚀 Actively seeking opportunities in **software development, AI engineering, and backend engineering**.
-* 🎓 Bachelor of Science in **Information Technology**, graduated from **Bulacan Agricultural State College (BASC)**.
-* 🛠️ Interested in **software architecture, SOLID principles, system design, and maintainable software**.
-* 🧠 I enjoy building core logic and systems from the ground up to understand how they work under the hood.
-* 🤖 Exploring **AI engineering, LLM applications, RAG, and intelligent software systems**.
+I'm a BS Information Technology graduate interested in building
+reliable, maintainable, and thoughtfully engineered software.
+
+- 🎓 BS Information Technology — Bulacan Agricultural State College.
+- 💻 Primarily working with C#/.NET and Python.
+- 🧠 Interested in software architecture, backend engineering,
+  system design, and understanding systems beneath abstractions.
+- 🤖 Exploring LLM applications, RAG pipelines, and AI-powered workflows.
+- 🔍 Currently strengthening my understanding of computer science
+  fundamentals and software engineering principles.
 
 ---
 
@@ -173,35 +178,42 @@ A lightweight, multi-threaded static file server built with C# and raw TCP socke
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge\&logo=django\&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-0055DA?style=for-the-badge\&logo=fastapi\&logoColor=white)
 
-**AI & Data**
-
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-000000?style=for-the-badge\&logo=openai\&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge\&logo=anthropic\&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge\&logo=ollama\&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-000000?style=for-the-badge\&logo=chroma\&logoColor=white)
-
-
 **Frontend**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge\&logo=tailwind-css\&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
 
+
+**AI & Data**
+
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge\&logo=ollama\&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-000000?style=for-the-badge\&logo=chroma\&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-000000?style=for-the-badge\&logo=openai\&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge\&logo=anthropic\&logoColor=white)
+
 **Databases & Testing**
 
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge\&logo=mysql\&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+
+**Testing & DevOps**
+
 ![xUnit](https://img.shields.io/badge/xUnit.net-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
 ![PyTest](https://img.shields.io/badge/PyTest-0A9EDC?style=for-the-badge\&logo=pytest\&logoColor=white)
-
-**DevOps & Development Tools**
-
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge\&logo=github-actions\&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)
+
+**Development Tools**
+
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 **Systems & Hardware**
 
@@ -213,8 +225,7 @@ A lightweight, multi-threaded static file server built with C# and raw TCP socke
 ### 🧠 Engineering Philosophy
 
 > Don't outsource your thinking to Ai
-
----
+> Use tools to extend your capabilities, not replace your understanding.
 
 ---
 
