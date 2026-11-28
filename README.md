@@ -147,10 +147,10 @@ A lightweight, multi-threaded static file server built with C# and raw TCP socke
   <table border="0">
     <tr>
       <td align="center" width="50%">
-        <img src="profile/stats.svg" height="180" alt="GitHub Stats" />
+        <img src="profile/stats.svg" height="180" />
       </td>
       <td align="center" width="50%">
-        <img src="profile/top-langs.svg" height="180" alt="Top Languages" />
+       <img src="profile/top-langs.svg" height="180" />
       </td>
     </tr>
   </table>
