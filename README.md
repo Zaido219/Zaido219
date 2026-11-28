@@ -5,11 +5,12 @@
 <br /><br />
 <div align="center">
 
-  <!-- Hero Text -->
-
-  <h1>Hi 👋, I'm John Phillip Lor Malbas!</h1>
-
-  <h3><b>Software Developer | C#/.NET, Python, Full-Stack & AI Applications.</b></h3>
+  <h3>
+  Software Developer | Backend Engineering, C#/.NET & AI Systems
+</h3>
+<p>
+  Building reliable software through thoughtful engineering and continuous exploration.
+</p>
 </div>
 
 ---
