@@ -43,7 +43,7 @@ reliable, maintainable, and thoughtfully engineered software.
 
 ### 📱 **FB Content Automation**
 
-An experimental content pipeline that transforms single concept inputs into brand-aligned image prompts and handles automated publishing. Built for the Batang90 concept to automate prompt engineering, human-in-the-loop review, and direct social media deployment.
+A content automation pipeline that transforms single-concept inputs into brand-aligned image prompts and streamlines social media publishing. Built for the Batang90 concept, it integrates prompt engineering, human-in-the-loop review, image generation, and direct social media deployment.
 
 **Tech Stack:**
 
