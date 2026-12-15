@@ -32,10 +32,8 @@ reliable, maintainable, and thoughtfully engineered software.
 
 ### 🔭 Currently Exploring
 
-* **AI Engineering** — building practical applications around LLMs, RAG, embeddings, and AI-powered workflows.
-* **Backend Systems** — APIs, databases, networking, concurrency, and service architecture.
-* **Software Architecture** — SOLID principles, separation of concerns, dependency management, and maintainable system design.
-* **C# / .NET** — strengthening my understanding of application architecture, system design, and backend development.
+* **Rust & Systems Programming** — Diving into ownership, memory safety, and zero-cost abstractions to deepen my understanding of low-level execution and concurrency.
+* **Modern Frontend Engineering** — Building responsive, interactive user interfaces to deliver complete end-to-end applications alongside my backend systems.
 
 ---
 
@@ -176,7 +174,6 @@ A lightweight, multi-threaded static file server built with C# and raw TCP socke
 
 **Frontend**
 
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge\&logo=tailwind-css\&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
