@@ -40,6 +40,32 @@ reliable, maintainable, and thoughtfully engineered software.
 ---
 
 ### 📂 Featured Projects
+### 🧹 **Shred**
+
+A Windows file-cleanup utility with both a WPF desktop interface and a command-line tool for finding and reviewing file clutter. It scans user folders, flags removal candidates with plain-language reasons, and safely moves confirmed files to the Windows Recycle Bin.
+
+**Tech Stack:**
+
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![WPF](https://img.shields.io/badge/WPF-0078D4?style=flat-square&logo=windows&logoColor=white)
+![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+
+**Focus:**
+
+- MVVM architecture with framework-neutral ViewModels.
+- Rule-based file scoring and hash-based duplicate detection.
+- Safe deletion workflows with dry-run previews and Recycle Bin integration.
+- Automated testing across core logic, ViewModels, and WPF views.
+
+<div align="center">
+  <img src="assets/images/projects/shred/screenshot.png" width="48%" alt="Shred" />
+</div>
+
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zaido219/Shred)
+
+<br />
+
 
 ### 📱 **FB Content Automation**
 
@@ -118,26 +144,6 @@ A desktop chess application built with C# and Raylib, focusing on board-state re
 </div>
 
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/Zaido219/custom-chess-engine)
-
-<br />
-
-### 🌐 **Static Web Server**
-
-A lightweight, multi-threaded static file server built with C# and raw TCP sockets. The project explores networking fundamentals by implementing HTTP request parsing and connection handling without relying on high-level web server abstractions.
-
-**Tech Stack:**
-
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square\&logo=c-sharp\&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square\&logo=dotnet\&logoColor=white)
-
-**Focus:**
-
-* HTTP/1.1 request parsing and response handling.
-* TCP socket communication.
-* Concurrent connection management.
-* Static asset delivery and stream handling.
-
-[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/Zaido219/static-html-server)
 
 <br />
 
