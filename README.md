@@ -227,7 +227,7 @@ A desktop chess application built with C# and Raylib, focusing on board-state re
 
 ### 🧠 Engineering Philosophy
 
-> Don't outsource your thinking to Ai
+> Don't outsource your thinking to AI
 > Use tools to extend your capabilities, not replace your understanding.
 
 ---
