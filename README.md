@@ -261,7 +261,7 @@ A desktop chess application built with C# and Raylib, focusing on board-state re
       </a>
     </td>
     <td>
-      <a href="https://personal-portfolio-one-dun-82.vercel.app/">
+      <a href="https://jpmalbas.vercel.app/">
         <img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio">
       </a>
     </td>
