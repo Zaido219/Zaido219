@@ -139,8 +139,8 @@ A desktop chess application built with C# and Raylib, focusing on board-state re
 
 
 <div align="center">
-  <img src="assets/images/projects/custom-chess/image.png" width="48%" alt="System Architecture" />
-  <img src="assets/images/projects/custom-chess/Screenshot 2026-07-27 192139.png" width="48%" alt="Streamlit UI Demo" />
+  <img src="assets/images/projects/custom-chess/image.png" width="48%" alt="Chess engine" />
+  <img src="assets/images/projects/custom-chess/Screenshot 2026-07-27 192139.png" width="48%" alt="Chess Engine Game Board" />
 </div>
 
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/Zaido219/custom-chess-engine)
