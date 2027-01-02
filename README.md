@@ -59,7 +59,7 @@ A Windows file-cleanup utility with both a WPF desktop interface and a command-l
 - Automated testing across core logic, ViewModels, and WPF views.
 
 <div align="center">
-  <img src="assets/images/projects/shred/screenshot.png" width="48%" alt="Shred" />
+  <img src="assets/images/projects/shred/image.png" width="48%" alt="Shred" />
 </div>
 
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zaido219/Shred)
