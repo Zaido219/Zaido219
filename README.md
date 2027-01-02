@@ -57,7 +57,7 @@ A Windows file-cleanup utility with both a WPF desktop interface and a command-l
 - Automated testing across core logic, ViewModels, and WPF views.
 
 <div align="center">
-  <img src="assets/images/projects/shred/screenshot.png" width="48%" alt="Shred" />
+  <img src="assets/images/projects/shred/image.png" width="48%" alt="Shred" />
 </div>
 
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zaido219/Shred)
@@ -137,8 +137,8 @@ A desktop chess application built with C# and Raylib, focusing on board-state re
 
 
 <div align="center">
-  <img src="assets/images/projects/custom-chess/image.png" width="48%" alt="System Architecture" />
-  <img src="assets/images/projects/custom-chess/Screenshot 2026-07-27 192139.png" width="48%" alt="Streamlit UI Demo" />
+  <img src="assets/images/projects/custom-chess/image.png" width="48%" alt="Chess engine" />
+  <img src="assets/images/projects/custom-chess/Screenshot 2026-07-27 192139.png" width="48%" alt="Chess Engine Game Board" />
 </div>
 
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/Zaido219/custom-chess-engine)
@@ -168,6 +168,7 @@ A desktop chess application built with C# and Raylib, focusing on board-state re
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge\&logo=c-sharp\&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=postgresql\&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
@@ -193,7 +194,7 @@ A desktop chess application built with C# and Raylib, focusing on board-state re
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-000000?style=for-the-badge\&logo=openai\&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge\&logo=anthropic\&logoColor=white)
 
-**Databases & Testing**
+**Databases**
 
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge\&logo=mysql\&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
@@ -223,7 +224,7 @@ A desktop chess application built with C# and Raylib, focusing on board-state re
 
 ### 🧠 Engineering Philosophy
 
-> Don't outsource your thinking to Ai
+> Don't outsource your thinking to AI
 > Use tools to extend your capabilities, not replace your understanding.
 
 ---
@@ -257,7 +258,7 @@ A desktop chess application built with C# and Raylib, focusing on board-state re
       </a>
     </td>
     <td>
-      <a href="https://personal-portfolio-one-dun-82.vercel.app/">
+      <a href="https://jpmalbas.vercel.app/">
         <img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio">
       </a>
     </td>
